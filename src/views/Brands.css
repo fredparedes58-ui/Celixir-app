@@ -1,0 +1,77 @@
+.brands-view {
+    padding-bottom: 2rem;
+}
+
+.brands-header {
+    margin-bottom: 3rem;
+}
+
+.stats-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-bottom: 4rem;
+}
+
+.stat-card {
+    padding: 1.5rem 1rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.stat-card h3 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    color: var(--text-accent);
+    margin-bottom: 0.5rem;
+}
+
+.stat-card p {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.collab-types-section {
+    margin-bottom: 4rem;
+}
+
+.featured-brands-section {
+    margin-bottom: 3rem;
+}
+
+.brands-carousel {
+    padding: 2rem;
+}
+
+.brands-logo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+.brands-logo-grid span {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    color: var(--text-primary);
+    opacity: 0.8;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* Desktop Polish */
+@media (min-width: 768px) {
+    .brands-logo-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .stat-card h3 {
+        font-size: 2.5rem;
+    }
+}

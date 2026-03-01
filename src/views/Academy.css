@@ -1,0 +1,147 @@
+.academy-view {
+    padding: 60px 24px;
+}
+
+.academy-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.view-subtitle {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    font-weight: 300;
+    margin-top: 10px;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+.course-card {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.course-image-wrapper {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.course-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.course-card:hover .course-image {
+    transform: scale(1.05);
+}
+
+.course-tag {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(5px);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-accent);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 1px solid var(--glass-border);
+}
+
+.course-info {
+    padding: 24px;
+}
+
+.course-info h3 {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.course-info p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.course-meta {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 24px;
+    font-size: 0.85rem;
+    color: var(--text-accent);
+    font-weight: 500;
+}
+
+.btn-full {
+    width: 100%;
+}
+/* Enrollment Modal Specifics */
+.enroll-form-container h2 {
+    margin-bottom: 12px;
+}
+
+.modal-subtitle {
+    display: block;
+    color: var(--text-accent);
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.modal-desc {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+}
+
+.form-group-simple {
+    margin-bottom: 16px;
+}
+
+.form-group-simple input {
+    width: 100%;
+    padding: 14px 20px;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    background: var(--bg-secondary);
+    transition: border-color 0.3s ease;
+}
+
+.form-group-simple input:focus {
+    outline: none;
+    border-color: var(--text-accent);
+}
+
+.enroll-success {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.success-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.enroll-success h2 {
+    margin-bottom: 12px;
+}
+
+.enroll-success p {
+    color: var(--text-secondary);
+}

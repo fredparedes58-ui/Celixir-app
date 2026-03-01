@@ -1,0 +1,123 @@
+.contact-view {
+    padding: 60px 24px;
+}
+
+.contact-card {
+    padding: 48px 32px;
+    border-radius: 20px;
+    margin-bottom: 60px;
+}
+
+.contact-intro {
+    text-align: center;
+    color: var(--text-secondary);
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+    font-weight: 300;
+}
+
+/* --- Contact Type Selector --- */
+.contact-type-selector {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.type-btn {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    padding: 0.8rem 1.5rem;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.type-btn:hover,
+.type-btn.active {
+    background: var(--text-accent);
+    color: var(--bg-primary);
+    border-color: var(--text-accent);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--text-accent);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    padding: 16px;
+    border: 1px solid rgba(212, 163, 163, 0.1);
+    background: #fff;
+    border-radius: 12px;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+    -webkit-appearance: none;
+    /* For custom select styling on iOS/macOS */
+    appearance: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--text-accent);
+    box-shadow: 0 0 0 4px rgba(212, 163, 163, 0.05);
+}
+
+.form-group textarea {
+    height: 150px;
+    resize: none;
+}
+
+.social-links-contact {
+    text-align: center;
+}
+
+.social-links-contact h3 {
+    font-size: 0.85rem;
+    margin-bottom: 30px;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+
+.social-icons span {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.social-icons span:hover {
+    color: var(--text-accent);
+}

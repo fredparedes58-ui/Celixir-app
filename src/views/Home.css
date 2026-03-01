@@ -1,0 +1,198 @@
+.home-view {
+    padding: 0;
+}
+
+.hero-section {
+    position: relative;
+    padding: 80px 20px 40px;
+    background: var(--accent-glow);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+    border-bottom: 1px solid rgba(212, 163, 163, 0.1);
+}
+
+.hero-title {
+    font-size: 3.2rem;
+    line-height: 1.05;
+    margin-bottom: 24px;
+    max-width: 500px;
+}
+
+.hero-description {
+    font-size: 1.15rem;
+    color: var(--text-secondary);
+    max-width: 420px;
+    margin: 0 auto 36px;
+    font-weight: 300;
+}
+
+.hero-image-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image {
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 150px 150px 20px 20px;
+    box-shadow: 0 30px 60px rgba(212, 163, 163, 0.15);
+    border: 8px solid #fff;
+}
+
+.masterclass-spotlight {
+    padding: 0 24px;
+    margin-top: -60px;
+    position: relative;
+    z-index: 10;
+}
+
+.spotlight-card {
+    padding: 40px;
+    text-align: center;
+    background: var(--glass-bg);
+    border: 1px solid var(--accent-gold);
+}
+
+.spotlight-tag {
+    display: inline-block;
+    padding: 6px 14px;
+    background: var(--text-accent);
+    color: #fff;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.spotlight-card h2 {
+    font-size: 2rem;
+    margin-bottom: 16px;
+}
+
+.spotlight-card p {
+    color: var(--text-secondary);
+    margin-bottom: 30px;
+    font-size: 1.05rem;
+}
+
+.spotlight-details {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 32px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-accent);
+}
+
+.btn-gold {
+    background: var(--text-accent);
+}
+
+.manifesto-section,
+.testimonials-section {
+    padding: 80px 24px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 48px;
+    font-size: 2.4rem;
+}
+
+.philosophy-grid,
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+/* --- B2B Ticker Styles --- */
+.b2b-ticker-container {
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    /* Full width breakout */
+    background: var(--text-accent);
+    color: var(--bg-primary);
+    padding: 0.6rem 0;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(212, 163, 163, 0.2);
+    margin-bottom: 2rem;
+    z-index: 10;
+}
+
+.b2b-ticker-content {
+    display: flex;
+    white-space: nowrap;
+    animation: scrollTicker 20s linear infinite;
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.b2b-ticker-container:hover .b2b-ticker-content {
+    animation-play-state: paused;
+}
+
+.b2b-ticker-content span {
+    padding: 0 1rem;
+}
+
+.ticker-separator {
+    color: var(--bg-secondary);
+    opacity: 0.6;
+}
+
+@keyframes scrollTicker {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.home-footer-links {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.philosophy-item,
+.testimonial-card {
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.philosophy-item h3 {
+    margin-bottom: 16px;
+    color: var(--text-accent);
+    font-size: 1.5rem;
+}
+
+.testimonial-text {
+    font-style: italic;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: var(--text-primary);
+}
+
+.testimonial-author {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--text-accent);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
